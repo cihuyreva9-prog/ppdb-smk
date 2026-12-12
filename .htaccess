@@ -1,0 +1,14 @@
+DirectoryIndex index.php index.html
+
+AddDefaultCharset UTF-8
+
+<IfModule mod_mime.c>
+    AddType text/html .php
+    AddType text/css .css
+    AddType application/javascript .js
+    AddType image/png .png
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+</IfModule>
